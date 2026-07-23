@@ -1,0 +1,14 @@
+# Environment — never commit real credentials
+.env
+
+# Build artifacts
+go-sqs-chat-agent
+go-challenge
+
+# macOS metadata
+.DS_Store
+._*
+
+# Test coverage
+*.out
+*.html
